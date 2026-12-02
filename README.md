@@ -1,3 +1,5 @@
+![Cocoklogi DNA Prodi Baru ITS — ShapeTool Magazine Vol. 12](./public/social-preview.png)
+
 # 🧬 Cocoklogi: DNA Prodi Baru ITS Kamu Banget!
 > **Interactive Diagnostic Quiz App for ITS Open Campus & Expo 2026**  
 > Kolaborasi Resmi Bersama **ShapeTool Magazine Vol. 12** • Institut Teknologi Sepuluh Nopember (ITS) Surabaya
@@ -92,6 +94,8 @@ shape-tool/
 │   └── types/                    # Kontrak tipe data TypeScript
 │       ├── api.ts                # Standar envelope ApiResponse<T> & RFC 7807
 │       └── quiz.ts               # Tipe domain (ProdiId, OptionKey, QuizResult, dsb)
+├── public/                       # Aset publik statis
+│   └── social-preview.png        # Banner GitHub Social Preview (1280x640px)
 ├── AGENTS.md                     # Pedoman umum untuk AI Coding Agent tim (Cursor/Claude/Copilot)
 ├── package.json                  # Dependensi proyek & npm scripts
 ├── tsconfig.json                 # Konfigurasi TypeScript strict
